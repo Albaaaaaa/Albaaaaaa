@@ -1,0 +1,121 @@
+<svg width="860" height="310" viewBox="0 0 860 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alba Developer Terminal Card">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="860" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131124"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="860" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45"/>
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13.5px;
+      }
+      .titlebar {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+        font-size: 12px;
+        fill: #94A3B8;
+      }
+      .prompt-user { fill: #A78BFA; font-weight: 700; }
+      .prompt-sym { fill: #38BDF8; font-weight: 700; }
+      .cmd { fill: #F8FAFC; }
+      .key { fill: #C084FC; font-weight: 600; }
+      .val { fill: #E2E8F0; }
+      .str { fill: #34D399; }
+      .comment { fill: #64748B; font-style: italic; }
+      .cursor {
+        animation: blink 1.05s step-end infinite;
+      }
+      .line-1 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.2s; }
+      .line-2 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.55s; }
+      .line-3 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.85s; }
+      .line-4 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.15s; }
+      .line-5 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.45s; }
+      .line-6 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.75s; }
+      .line-7 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.05s; }
+      .line-8 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.35s; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateX(-4px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer window -->
+  <rect x="2" y="2" width="856" height="306" rx="14" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5"/>
+
+  <!-- Top bar -->
+  <path d="M2 16C2 8.268 8.268 2 16 2H844C851.732 2 858 8.268 858 16V40H2V16Z" fill="#161B22"/>
+  <line x1="2" y1="40" x2="858" y2="40" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Traffic lights -->
+  <circle cx="24" cy="21" r="6" fill="#FF5F56"/>
+  <circle cx="44" cy="21" r="6" fill="#FFBD2E"/>
+  <circle cx="64" cy="21" r="6" fill="#27C93F"/>
+  <text x="430" y="25" text-anchor="middle" class="titlebar">alba@samarinda: ~/Albaaaaaa — zsh</text>
+
+  <!-- Terminal body -->
+  <g transform="translate(26, 70)" class="mono">
+    <!-- Command line -->
+    <g class="line-1">
+      <text x="0" y="0">
+        <tspan class="prompt-user">alba@umkt</tspan>
+        <tspan class="prompt-sym"> ~/dev</tspan>
+        <tspan class="cmd"> $ cat profile.json</tspan>
+      </text>
+    </g>
+
+    <g class="line-2">
+      <text x="0" y="28" class="val">{</text>
+    </g>
+
+    <g class="line-3">
+      <text x="20" y="54">
+        <tspan class="key">"name"</tspan><tspan class="val">: </tspan><tspan class="str">"Muhammad Ulil Albab"</tspan><tspan class="val">,</tspan>
+      </text>
+    </g>
+
+    <g class="line-4">
+      <text x="20" y="80">
+        <tspan class="key">"role"</tspan><tspan class="val">: </tspan><tspan class="str">"Informatics Engineering Student @ UMKT"</tspan><tspan class="val">,</tspan>
+      </text>
+    </g>
+
+    <g class="line-5">
+      <text x="20" y="106">
+        <tspan class="key">"building"</tspan><tspan class="val">: [</tspan><tspan class="str">"Android Apps (Kotlin)"</tspan><tspan class="val">, </tspan><tspan class="str">"Flutter"</tspan><tspan class="val">, </tspan><tspan class="str">"Full-Stack Web"</tspan><tspan class="val">, </tspan><tspan class="str">"ML &amp; CNN"</tspan><tspan class="val">],</tspan>
+      </text>
+    </g>
+
+    <g class="line-6">
+      <text x="20" y="132">
+        <tspan class="key">"currently_into"</tspan><tspan class="val">: </tspan><tspan class="str">"Jetpack Compose, 3D Web Experiences &amp; Applied AI"</tspan><tspan class="val">,</tspan>
+      </text>
+    </g>
+
+    <g class="line-7">
+      <text x="20" y="158">
+        <tspan class="key">"fun_fact"</tspan><tspan class="val">: </tspan><tspan class="str">"From Bayesian medical systems to 3D Javanese weddings &amp; stock GA-SVR"</tspan><tspan class="val">,</tspan>
+      </text>
+    </g>
+
+    <g class="line-8">
+      <text x="20" y="184">
+        <tspan class="key">"status"</tspan><tspan class="val">: </tspan><tspan class="str">"Shipping projects &amp; always down for cool collabs 🚀"</tspan>
+      </text>
+      <text x="0" y="210" class="val">}</text>
+      <text x="0" y="232">
+        <tspan class="prompt-user">alba@umkt</tspan>
+        <tspan class="prompt-sym"> ~/dev</tspan>
+        <tspan class="cmd"> $ </tspan>
+      </text>
+      <rect x="166" y="219" width="9" height="16" rx="1.5" fill="#A78BFA" class="cursor"/>
+    </g>
+  </g>
+</svg>

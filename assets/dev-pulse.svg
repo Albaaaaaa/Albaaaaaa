@@ -1,0 +1,121 @@
+<svg width="860" height="295" viewBox="0 0 860 295" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Live GitHub Dev Pulse">
+  <defs>
+    <linearGradient id="pulseBg" x1="0" y1="0" x2="860" y2="295" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#17122B"/>
+    </linearGradient>
+    <linearGradient id="pulseBorder" x1="0" y1="0" x2="860" y2="295" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.45"/>
+    </linearGradient>
+    <style>
+      .header {
+        font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        fill: #F8FAFC;
+      }
+      .stat-pill {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+        font-weight: 600;
+        font-size: 11.5px;
+        fill: #DDD6FE;
+      }
+      .section-label {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+        font-weight: 600;
+        font-size: 11.5px;
+        fill: #A78BFA;
+        letter-spacing: 0.6px;
+      }
+      .repo-name {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+        font-weight: 600;
+        font-size: 13px;
+        fill: #E2E8F0;
+      }
+      .repo-meta {
+        font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+        font-size: 12px;
+        fill: #94A3B8;
+      }
+      .repo-date {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+        font-size: 11.5px;
+        fill: #64748B;
+      }
+      .vibe {
+        font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+        font-style: italic;
+        font-size: 12.5px;
+        fill: #CBD5E1;
+      }
+      .sync {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+        font-size: 11px;
+        fill: #64748B;
+      }
+      .live-dot {
+        animation: livePulse 2s ease-in-out infinite;
+      }
+      @keyframes livePulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="291" rx="14" fill="url(#pulseBg)" stroke="url(#pulseBorder)" stroke-width="1.5"/>
+
+  <!-- Top header row -->
+  <circle cx="34" cy="34" r="5" fill="#10B981" class="live-dot"/>
+  <text x="48" y="39" class="header">Live Dev Pulse</text>
+
+  <!-- Summary pills -->
+  <g transform="translate(505, 20)">
+    <rect x="0" y="0" width="108" height="26" rx="13" fill="#2E1065" stroke="#7C3AED" stroke-opacity="0.5"/>
+    <text x="54" y="17" text-anchor="middle" class="stat-pill">Repos: 13</text>
+
+    <rect x="118" y="0" width="102" height="26" rx="13" fill="#2E1065" stroke="#7C3AED" stroke-opacity="0.5"/>
+    <text x="169" y="17" text-anchor="middle" class="stat-pill">Stars: 12</text>
+
+    <rect x="230" y="0" width="98" height="26" rx="13" fill="#2E1065" stroke="#7C3AED" stroke-opacity="0.5"/>
+    <text x="279" y="17" text-anchor="middle" class="stat-pill">Fans: 7</text>
+  </g>
+
+  <line x1="28" y1="60" x2="832" y2="60" stroke="#30363D" stroke-width="1"/>
+
+  <text x="28" y="86" class="section-label">RECENTLY UPDATED PUBLIC REPOSITORIES</text>
+  
+    <g transform="translate(28, 104)">
+      <rect x="0" y="0" width="804" height="36" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="18" cy="18" r="5" fill="#3178C6"/>
+      <text x="34" y="22.5" class="repo-name">Dashboard-Admin-UI-Free-Download</text>
+      <text x="485" y="22.5" class="repo-meta">TypeScript</text>
+      <text x="640" y="22.5" class="repo-meta">★ 0</text>
+      <text x="786" y="22.5" text-anchor="end" class="repo-date">14 Dec 2026</text>
+    </g>
+
+    <g transform="translate(28, 148)">
+      <rect x="0" y="0" width="804" height="36" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="18" cy="18" r="5" fill="#B07219"/>
+      <text x="34" y="22.5" class="repo-name">youtube-browser</text>
+      <text x="485" y="22.5" class="repo-meta">Java</text>
+      <text x="640" y="22.5" class="repo-meta">★ 0</text>
+      <text x="786" y="22.5" text-anchor="end" class="repo-date">09 Nov 2026</text>
+    </g>
+
+    <g transform="translate(28, 192)">
+      <rect x="0" y="0" width="804" height="36" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="18" cy="18" r="5" fill="#00B4AB"/>
+      <text x="34" y="22.5" class="repo-name">Islamic-Companion-App-for-Worship-and-Learn…</text>
+      <text x="485" y="22.5" class="repo-meta">Dart</text>
+      <text x="640" y="22.5" class="repo-meta">★ 3</text>
+      <text x="786" y="22.5" text-anchor="end" class="repo-date">09 Nov 2026</text>
+    </g>
+
+  <!-- Bottom vibe / quote bar -->
+  <line x1="28" y1="244" x2="832" y2="244" stroke="#30363D" stroke-width="1"/>
+  <text x="28" y="269" class="vibe">⚡ "First, solve the problem. Then, write the code."</text>
+  <text x="832" y="269" text-anchor="end" class="sync">Synced: 17 Dec 2026, 15:37 WITA</text>
+</svg>
